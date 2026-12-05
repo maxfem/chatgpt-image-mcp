@@ -1,5 +1,7 @@
 # ChatGPT Image MCP
 
+![ChatGPT Image MCP: agente de IA, servidor MCP, fila única, Chrome logado, imagem.png](docs/banner.png)
+
 Servidor MCP + skill para gerar e editar imagens no **ChatGPT** direto do chat do agente (Claude Code, Cursor, Antigravity, Codex), usando a conta logada no navegador. **Não usa a API da OpenAI** e não tem custo por imagem: vale o limite do plano da conta.
 
 Mesma arquitetura do [flow-studio-mcp](https://github.com/NicolasCoder/flow-studio-mcp): MCP fino, daemon de fila central única, Chrome isolado fora da tela e Auto-Healing por `selectors.json`.
