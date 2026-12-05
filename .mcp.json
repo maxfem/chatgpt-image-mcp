@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "chatgpt-image": {
+      "command": ".venv/bin/python",
+      "args": [
+        "chatgpt_mcp_server.py"
+      ]
+    }
+  }
+}

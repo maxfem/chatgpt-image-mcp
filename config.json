@@ -1,0 +1,14 @@
+{
+  "processos_simultaneos": 1,
+  "espera_minima": 4,
+  "espera_maxima": 10,
+  "modo_invisivel": true,
+  "proporcao_padrao": "",
+  "modelo_url": "",
+  "usar_ferramenta_imagem": false,
+  "chat_temporario": false,
+  "timeout_geracao_seg": 420,
+  "estabilidade_seg": 8,
+  "tolerancia_sem_imagem_seg": 150,
+  "lado_minimo_px": 256
+}

@@ -1,0 +1,49 @@
+{
+  "urls": {
+    "home": "https://chatgpt.com/",
+    "session_api": "/api/auth/session"
+  },
+  "selectors": {
+    "prompt_editor": "#prompt-textarea, div.ProseMirror[contenteditable=\"true\"], textarea[data-testid=\"prompt-textarea\"], textarea#mobile-composer-prompt, form textarea",
+    "send_btn": "button[data-testid=\"send-button\"], #composer-submit-button, button[aria-label=\"Send prompt\"], button[aria-label=\"Enviar prompt\"], button[type=\"submit\"][aria-label^=\"Enviar\"], button[type=\"submit\"][aria-label^=\"Send\"], form:has([contenteditable=\"true\"], textarea) button[type=\"submit\"]",
+    "stop_btn": "button[data-testid=\"stop-button\"], button[aria-label^=\"Stop\"], button[aria-label^=\"Interromper\"], button[aria-label^=\"Parar\"]",
+    "file_input": "input[type=\"file\"]",
+    "assistant_message": "[data-response-body], [data-message-author-role=\"assistant\"], li[data-message-role=\"assistant\"]",
+    "user_message": "[data-user-message-bubble], [data-message-author-role=\"user\"], li[data-message-role=\"user\"]",
+    "turn_container": "[data-turn-key], article, [data-testid^=\"conversation-turn-\"], li[data-message-role]",
+    "generated_img": "[data-testid=\"generated-image-gallery\"] img, [data-testid=\"generated-image-preview\"] img",
+    "turn_done_self": "li[data-message-complete]",
+    "turn_done_marker": "[data-conversation-role=\"assistant\"][data-final-response], [data-testid=\"copy-turn-action-button\"], [data-testid=\"good-response-turn-action-button\"]",
+    "login_btn": "[data-testid=\"login-button\"], a[href*=\"/auth/login\"], button:has-text(\"Log in\"), button:has-text(\"Entrar\")",
+    "profile_btn": "[data-testid=\"accounts-profile-button\"], [data-testid=\"profile-button\"]",
+    "tools_btn": "#system-hint-button, button[data-testid=\"composer-plus-btn\"], button[aria-label=\"Choose tool\"], button[aria-label=\"Escolher ferramenta\"]",
+    "tool_create_image": "[role=\"menuitemradio\"]:has-text(\"Create image\"), [role=\"menuitemradio\"]:has-text(\"Criar imagem\"), [role=\"menuitem\"]:has-text(\"Create image\"), [role=\"menuitem\"]:has-text(\"Criar imagem\")",
+    "alerts": "[role=\"alert\"], [data-testid*=\"error\"], .text-token-text-error"
+  },
+  "image_url_patterns": [
+    "/backend-api/estuary/content",
+    "/backend-api/files/",
+    "oaiusercontent.com"
+  ],
+  "prompt_templates": {
+    "nova": "Gere uma imagem agora com a ferramenta de criação de imagens. Não responda com texto e não faça perguntas: gere direto.{proporcao}{extras}\n\n{prompt}",
+    "continuar": "Gere uma nova versão da imagem com a alteração abaixo. Não responda com texto e não faça perguntas: gere direto.{proporcao}{extras}\n\n{prompt}",
+    "referencias": " Use as imagens anexadas como referência.",
+    "fundo_transparente": " Fundo transparente (PNG com canal alfa)."
+  },
+  "aspect_hints": {
+    "1:1": " Proporção quadrada 1:1 (1024x1024).",
+    "2:3": " Proporção vertical 2:3 (1024x1536).",
+    "3:4": " Proporção vertical 3:4.",
+    "4:5": " Proporção vertical 4:5.",
+    "9:16": " Proporção vertical 9:16.",
+    "3:2": " Proporção horizontal 3:2 (1536x1024).",
+    "4:3": " Proporção horizontal 4:3.",
+    "16:9": " Proporção horizontal 16:9."
+  },
+  "challenge_titles": [
+    "Just a moment",
+    "Um momento",
+    "Attention Required"
+  ]
+}

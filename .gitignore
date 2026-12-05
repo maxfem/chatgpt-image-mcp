@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.db
+*.db-journal
+*.sqlite
+*.log
+.env
+.venv/
+venv/
+.cursor/
+.DS_Store
+_inspect_*.py
+_test_*.py
+
+diagnostics/
+imagens_geradas/
